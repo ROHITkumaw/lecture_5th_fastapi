@@ -1,0 +1,7 @@
+swagger file 
+/docs
+/redoc
+fastapi understand jinja2 and in json format 
+starlett for handling exception 
+pydantic ------ biggest strenth for fastapi 
+
